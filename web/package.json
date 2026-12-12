@@ -35,7 +35,7 @@
 		"#lib": "./src/lib/index.js",
 		"#lib/*": "./src/lib/*"
 	},
-	"packageManager": "pnpm@12.18.0",
+	"packageManager": "pnpm@12.22.0",
 	"engines": {
 		"node": ">=26"
 	}
