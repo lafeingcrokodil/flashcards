@@ -295,6 +295,12 @@ Only use dependency versions that were published at least 14 days ago (Go
 modules, GitHub Actions, npm packages, Terraform providers and container
 images).
 
+The one exception is a Go patch release that fixes a vulnerability that
+govulncheck reports in the standard library: update `go.mod` and the
+`Dockerfile`'s `golang` image to it straight away, rather than leaving the
+deployed server exposed for 14 days. The PR says that it uses this
+exception, and when the release and the image's digest were published.
+
 Dependabot's cooldown doesn't cover every base image update, so before a
 PR that adds a digest to the `Dockerfile` is merged (Dependabot's or not),
 check that the digest is old enough:
